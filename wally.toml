@@ -1,0 +1,11 @@
+[package]
+name = "nqwol/ootdc2"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+NetRay = "pigiogigio/netray@0.1.2"
+
+[server-dependencies]
+ProfileService = "firebird702/profileservice@1.1.0"
